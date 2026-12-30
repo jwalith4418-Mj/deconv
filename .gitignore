@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+dist/
+*.sif
+references/
+.ipynb_checkpoints/
+.DS_Store
+*.h5ad
+*.parquet
