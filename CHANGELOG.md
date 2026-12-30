@@ -1,8 +1,21 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 — 2026-12-30
 
-### Changed
+First release. The package as used in the thesis, with its whole API translated to English.
+
+### Added
+
+- `Reference` from AnnData, count matrix or (sample, cell type) table; optional cells and metacells.
+- Ten methods with the same `estimate(ref, bulk)` interface: NNLS, DWLS, MuSiC, Bisque, DeMixSC, GeneFactor,
+  MetacellGraph, ConfusablePairs, NeighborSamples and BayesPrism (through R).
+- Evaluation: benchmarks of four kinds (`truth`, `expected`, `pairs`, `order`), simulated mixtures and `compare`.
+- Plotting: schematic cross-section of the *Arabidopsis* root.
+- Synthetic atlas (`deconv.synthetic`) and three example notebooks.
+- Apptainer image with R and BayesPrism (`container/`).
+- MIT licence.
+
+### Changed since the thesis version
 
 - The whole package is now in English: modules, classes, functions, parameters, string options, `info_` keys,
   result columns, docstrings, error messages, README, tests, notebooks and the container. There are no Spanish
@@ -23,16 +36,3 @@
     `cpm_sobre='comunes'/'todos'` → `cpm_over='common'/'all'`.
   - extras and groups: `deconv[graficos]` → `deconv[plotting]`; dependency group `ejemplos` → `examples`;
     folder `contenedor/` → `container/`.
-
-## 0.1.0 (first public version)
-
-First public version of the package (code from version 0.1.0 of the thesis).
-
-- `Reference` from AnnData, count matrix or (sample, cell type) table; optional cells and metacells.
-- Ten methods with the same `estimate(ref, bulk)` interface: NNLS, DWLS, MuSiC, Bisque, DeMixSC, GeneFactor,
-  MetacellGraph, ConfusablePairs, NeighborSamples and BayesPrism (through R).
-- Evaluation: benchmarks of four kinds (`truth`, `expected`, `pairs`, `order`), simulated mixtures and `compare`.
-- Plotting: schematic cross-section of the *Arabidopsis* root.
-- Synthetic atlas (`deconv.synthetic`) and three example notebooks.
-- Apptainer image with R and BayesPrism (`container/`).
-- MIT licence.
